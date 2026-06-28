@@ -673,9 +673,73 @@ img{max-width:100%;display:block}
 }
 .map-item strong{color:var(--indigo)}
 @media(max-width:768px){.course-map{grid-template-columns:1fr}}
+
+/* ===== Top Banner ===== */
+.top-banner{
+  background:var(--indigo-deep);
+  color:var(--gold-bright);
+  text-align:center;
+  padding:8px 16px;
+  font-size:0.8125rem;
+  letter-spacing:2px;
+  font-weight:500;
+  border-bottom:1px solid rgba(201,169,97,0.2);
+  position:fixed;top:0;left:0;right:0;z-index:1001;
+}
+.top-banner span{
+  display:inline-flex;align-items:center;gap:6px;
+}
+.top-banner .banner-dot{
+  width:6px;height:6px;border-radius:50%;
+  background:var(--gold-bright);
+  animation:blink 2s infinite;
+}
+@keyframes blink{
+  0%,100%{opacity:1}
+  50%{opacity:0.3}
+}
+body{padding-top:36px}
+.nav{top:36px}
+@media(max-width:768px){
+  .top-banner{font-size:0.6875rem;letter-spacing:1px;padding:6px 12px}
+  body{padding-top:32px}
+  .nav{top:32px}
+}
+
+/* ===== Hero Notice Badge ===== */
+.hero-notice{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 20px;
+  background:rgba(201,169,97,0.1);
+  border:1px solid rgba(201,169,97,0.3);
+  border-radius:50px;
+  font-size:0.8125rem;
+  color:var(--gold-bright);
+  margin-top:24px;
+  font-weight:500;
+  letter-spacing:1px;
+}
+
+/* ===== Footer Notice ===== */
+.footer-notice{
+  margin-top:20px;
+  padding:12px 24px;
+  background:rgba(201,169,97,0.08);
+  border:1px solid rgba(201,169,97,0.2);
+  border-radius:var(--radius-sm);
+  display:inline-block;
+  font-size:0.8125rem;
+  color:var(--gold-bright);
+  letter-spacing:1px;
+}
 </style>
 </head>
 <body>
+
+<!-- ===== Top Banner ===== -->
+<div class="top-banner">
+  <span><span class="banner-dot"></span>本网站仅供 AI 应用工程师培训所用</span>
+</div>
 
 <!-- ===== Navigation ===== -->
 <nav class="nav">
@@ -708,6 +772,7 @@ img{max-width:100%;display:block}
     </div>
     <p class="hero-instructor">讲师：<strong>陈菜根</strong> · 数字经济博主 |《精通AI Agent》联合作者</p>
     <a class="hero-cta" data-target="framework">开始探索 →</a>
+    <div class="hero-notice">⚠ 本网站仅供 AI 应用工程师培训所用</div>
   </div>
   <div class="hero-scroll">SCROLL ↓</div>
 </section>
@@ -1390,6 +1455,7 @@ img{max-width:100%;display:block}
   <p><strong>AI 五力模型 · KPMEC</strong></p>
   <p>Knowledge · Product · Market · Earnings · Collaboration</p>
   <p style="margin-top:16px;font-size:0.8125rem">讲师：陈菜根 · 数字经济博主 |《精通AI Agent》联合作者</p>
+  <div class="footer-notice">⚠ 本网站仅供 AI 应用工程师培训所用</div>
 </footer>
 
 <script>
